@@ -75,3 +75,10 @@ upskill/*.md
 
 # Brainstorm mockups (superpowers visual companion) - never ship
 .superpowers/
+
+# Personal webchat prompt files filled with real private resume data (never push)
+webchat-prompts/01-候选人主档案.md
+webchat-prompts/04-DeepSeek单文件全合一包-个人版.md
+webchat-prompts/*-个人版*.md
+webchat-prompts/*-我的档案*.md
+webchat-prompts/*.private.md

@@ -6,6 +6,14 @@
 
 *The job search that runs on your machine.*
 
+> [!TIP]
+> **🇨🇳 想直接在 ChatGPT / Gemini / DeepSeek 网页版零部署使用？**
+> 无需安装 Claude Code、Docker 或 LaTeX，也不需要买 API Key！已将最新官方工作流浓缩整理成中文 Prompt 与知识库文件包：
+> 👉 **[点击查看三平台零部署中文使用指南（`webchat-prompts/README.md`）](webchat-prompts/README.md)**
+>
+> - **ChatGPT（Projects / Custom GPT） & Gemini（Gems）**：上传 [主档案模板](webchat-prompts/01-候选人主档案模板.md) + [核心规则知识库](webchat-prompts/02-核心规则知识库.md)，粘贴 [专用系统指令](webchat-prompts/03-系统指令-ChatGPT与Gemini专用.md)。
+> - **DeepSeek 网页版**：直接拖拽上传 [单文件全合一包](webchat-prompts/04-DeepSeek单文件全合一包.md) 即可使用。
+
 <p align="center">
   <a href="https://trendshift.io/repositories/43622?utm_source=trendshift-badge&amp;utm_medium=badge&amp;utm_campaign=badge-trendshift-43622" target="_blank" rel="noopener noreferrer"><img src="https://trendshift.io/api/badge/trendshift/repositories/43622/daily" alt="MadsLorentzen%2Fai-job-search | Trendshift" width="250" height="55"/></a>
 </p>
